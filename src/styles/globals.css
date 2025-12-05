@@ -1,0 +1,312 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --background: #ffffff;
+  --foreground: oklch(0.145 0 0);
+  --card: #ffffff;
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: #1e40af;
+  --primary-foreground: #ffffff;
+  --secondary: oklch(0.95 0.0058 264.53);
+  --secondary-foreground: #1e40af;
+  --muted: #ececf0;
+  --muted-foreground: #717182;
+  --accent: #e9ebef;
+  --accent-foreground: #1e40af;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: rgba(0, 0, 0, 0.1);
+  --input: transparent;
+  --input-background: #f3f3f5;
+  --switch-background: #cbced4;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #1e40af;
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: #1e40af;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: #1e40af;
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: #1e40af;
+  
+  /* Synergy Brand Colors */
+  --synergy-primary: #1e40af;
+  --synergy-secondary: #0891b2;
+  --synergy-accent: #dc2626;
+  --synergy-teal: #14b8a6;
+  --synergy-light-blue: #e0f2fe;
+  --synergy-light-teal: #f0fdfa;
+  --synergy-light-red: #fef2f2;
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: #3b82f6;
+  --primary-foreground: #ffffff;
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: #3b82f6;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: #3b82f6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: #3b82f6;
+  
+  /* Synergy Brand Colors - Dark Mode */
+  --synergy-primary: #3b82f6;
+  --synergy-secondary: #06b6d4;
+  --synergy-accent: #ef4444;
+  --synergy-teal: #2dd4bf;
+  --synergy-light-blue: #1e3a8a;
+  --synergy-light-teal: #164e63;
+  --synergy-light-red: #7f1d1d;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  
+  /* Synergy Brand Colors */
+  --color-synergy-primary: var(--synergy-primary);
+  --color-synergy-secondary: var(--synergy-secondary);
+  --color-synergy-accent: var(--synergy-accent);
+  --color-synergy-teal: var(--synergy-teal);
+  --color-synergy-light-blue: var(--synergy-light-blue);
+  --color-synergy-light-teal: var(--synergy-light-teal);
+  --color-synergy-light-red: var(--synergy-light-red);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
+
+/* Medical Background Styling */
+.medical-bg {
+  position: relative;
+}
+
+.medical-bg::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0.03;
+  background-image: 
+    radial-gradient(circle at 25% 25%, #3b82f6 1px, transparent 1px),
+    radial-gradient(circle at 75% 75%, #10b981 1px, transparent 1px),
+    radial-gradient(circle at 50% 10%, #ef4444 0.5px, transparent 0.5px),
+    radial-gradient(circle at 10% 90%, #8b5cf6 0.5px, transparent 0.5px);
+  background-size: 50px 50px, 80px 80px, 30px 30px, 60px 60px;
+  background-position: 0 0, 40px 40px, 15px 15px, 30px 30px;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.dark .medical-bg::before {
+  opacity: 0.05;
+}
+
+/* Medical Icons Pattern for Authentic Feel */
+.medical-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23dbeafe' fill-opacity='0.3'%3E%3Cpath d='M30 25c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm0 8c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3z'/%3E%3Cpath d='M29 27h2v6h-2zm-3-1h6v2h-6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.dark .medical-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23374151' fill-opacity='0.1'%3E%3Cpath d='M30 25c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm0 8c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3z'/%3E%3Cpath d='M29 27h2v6h-2zm-3-1h6v2h-6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Connection Quality Indicator Colors */
+.connection-excellent { @apply bg-green-500; }
+.connection-good { @apply bg-blue-500; }
+.connection-poor { @apply bg-yellow-500; }
+.connection-offline { @apply bg-red-500; }
+
+/* Medical Card Styling */
+.medical-card {
+  @apply bg-white/80 dark:bg-gray-800/80 backdrop-blur-sm border border-synergy-primary/20 dark:border-synergy-primary/20 shadow-lg;
+}
+
+/* Synergy Brand Styling */
+.synergy-gradient {
+  background: linear-gradient(135deg, var(--synergy-primary) 0%, var(--synergy-secondary) 100%);
+}
+
+.synergy-card {
+  @apply bg-gradient-to-br from-synergy-light-blue to-white dark:from-gray-800 dark:to-gray-700 border border-synergy-primary/20 dark:border-synergy-primary/30;
+}
+
+.synergy-button {
+  @apply bg-synergy-primary hover:bg-synergy-primary/90 text-white;
+}
+
+.synergy-accent-button {
+  @apply bg-synergy-teal hover:bg-synergy-teal/90 text-white;
+}
+
+.synergy-emergency-button {
+  @apply bg-synergy-accent hover:bg-synergy-accent/90 text-white;
+}
+
+/* Voice Assistant Pulse Animation */
+.voice-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .5;
+  }
+}
+
+/* Medical Professional Theme */
+.doctor-card {
+  @apply bg-gradient-to-br from-synergy-light-blue to-white dark:from-gray-800 dark:to-gray-700 border border-synergy-primary/30 dark:border-synergy-primary/50;
+}
+
+.emergency-card {
+  @apply bg-gradient-to-br from-synergy-light-red to-white dark:from-red-900/20 dark:to-gray-800 border border-synergy-accent/30 dark:border-synergy-accent/50;
+}
+
+.health-card {
+  @apply bg-gradient-to-br from-synergy-light-teal to-white dark:from-teal-900/20 dark:to-gray-800 border border-synergy-teal/30 dark:border-synergy-teal/50;
+}
