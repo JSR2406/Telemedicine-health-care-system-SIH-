@@ -1,11 +1,32 @@
+# Rural Telemedicine · Workflow Prototype
 
-  # Telemedicine App Workflow
+React/Vite interface prototype derived from the original [Telemedicine App Workflow Figma design](https://www.figma.com/design/vUBIHujc6amOgOxpOFafo5/Telemedicine-App-Workflow). It explores navigation and healthcare service journeys; it is not a validated clinical or telemedicine service.
 
-  This is a code bundle for Telemedicine App Workflow. The original project is available at https://www.figma.com/design/vUBIHujc6amOgOxpOFafo5/Telemedicine-App-Workflow.
+`TypeScript` · `React` · `Vite` · `Radix UI`
 
-  ## Running the code
+## Engineering map
 
-  Run `npm i` to install the dependencies.
+| Path | Responsibility |
+| --- | --- |
+| [`src/App.tsx`](src/App.tsx) | Application composition |
+| [`src/components`](src/components) | Workflow components |
+| [`src/services`](src/services) | Service integration modules |
+| [`src/hooks`](src/hooks) | Reusable state/behavior |
+| [`src/Attributions.md`](src/Attributions.md) | Original design and asset acknowledgements |
 
-  Run `npm run dev` to start the development server.
-  
+## Local development
+
+Install Node.js and npm, then from the repository root:
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local address printed by the development server. Verify the production bundle with `npm run build`.
+
+Use the prototype with sample information, never patient records.
+
+## Contributing
+
+Review the implementation before proposing changes. Keep changes scoped to the UI, state management, or build configuration, include a reproducible example or validation step, and submit a pull request against the default branch. Never commit credentials or real user data.
