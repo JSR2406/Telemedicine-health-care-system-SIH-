@@ -1,32 +1,9 @@
-# Rural Telemedicine · Workflow Prototype
+# Gramin Swasthya Connect — fictional reviewer preview
 
-React/Vite interface prototype derived from the original [Telemedicine App Workflow Figma design](https://www.figma.com/design/vUBIHujc6amOgOxpOFafo5/Telemedicine-App-Workflow). It explores navigation and healthcare service journeys; it is not a validated clinical or telemedicine service.
+A local, single-page SIH concept exercise, not healthcare, diagnosis, triage, real appointment booking or telemedicine. The active entry point `src/main.tsx` imports only `ReviewerApp`, a finite local-state model and CSS. No personal data fields, free text, provider calls, camera/microphone, communications, telemetry, persistence, clinical information or real doctors. Production HTML uses a restrictive CSP with no data connections. Local browser reload clears the exercise.
 
-`TypeScript` · `React` · `Vite` · `Radix UI`
+Choose a fictional station, fixed sample slot and audio/video interface mockup; create a draft, mark UI reviewed, remove or reset. Only finite fixture values accepted, no duplicate active station-slot selections, history bounded at 12. Status does not signify a real appointment, clinical assessment or consent.
 
-## Engineering map
+The older detailed screens and API integration sources remain as unmounted historical design artifacts; App.tsx retains only legacy type declarations and forwards its default export to the fictional reviewer; not part of the built active entry. Do not use those as an alternate health intake route. No backend/service, identity, actual clinical safety, appointment inventory, persistence, device access, data security/compliance, accessibility certification, load handling or provider integration is proven. Before any production health feature, qualified clinical and privacy reviews, verified service ownership, authenticated tenant-scoped storage, consent, audit and security/load validation are required.
 
-| Path | Responsibility |
-| --- | --- |
-| [`src/App.tsx`](src/App.tsx) | Application composition |
-| [`src/components`](src/components) | Workflow components |
-| [`src/services`](src/services) | Service integration modules |
-| [`src/hooks`](src/hooks) | Reusable state/behavior |
-| [`src/Attributions.md`](src/Attributions.md) | Original design and asset acknowledgements |
-
-## Local development
-
-Install Node.js and npm, then from the repository root:
-
-```bash
-npm install
-npm run dev
-```
-
-Open the local address printed by the development server. Verify the production bundle with `npm run build`.
-
-Use the prototype with sample information, never patient records.
-
-## Contributing
-
-Review the implementation before proposing changes. Keep changes scoped to the UI, state management, or build configuration, include a reproducible example or validation step, and submit a pull request against the default branch. Never commit credentials or real user data.
+Run `npm ci --ignore-scripts`, `npm test`, `npm run build`, then `npm run test:bundle`. Use `npm run preview` locally to inspect built static HTML. No external provider or patient data was used.
